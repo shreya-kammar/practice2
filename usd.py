@@ -1,10 +1,10 @@
 import sys 
-def ind_to_usd(a,r):
+def ind_to_usd(a):
 
-    return a/r
+    return a/98
 
 if __name__=="__main__":
     amount = float(sys.argv[1])
-    rate = float(sys.argv[2])
-    money = ind_to_usd(amount,rate)
+   
+    money = ind_to_usd(amount)
     print("exchange rate rupees to dollars :",money)
